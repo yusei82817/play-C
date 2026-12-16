@@ -1,0 +1,10 @@
+:- initialization(main).
+
+main :-
+    Ch = 'A',
+    Text = "Hello",
+    Num = 42,
+    write('文字: '), write(Ch), nl,
+    format('文字列: ~s~n', [Text]),
+    write('数値: '), write(Num), nl,
+    halt.
