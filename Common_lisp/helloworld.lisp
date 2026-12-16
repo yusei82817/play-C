@@ -1,0 +1,6 @@
+(let ((ch #\A)
+      (text "Hello")
+      (num 42))
+  (format t "文字: ~a~%" ch)
+  (format t "文字列: ~a~%" text)
+  (format t "数値: ~a~%" num))
